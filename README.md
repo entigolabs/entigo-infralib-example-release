@@ -14,3 +14,5 @@ sources:
 ```
 
 No release has been published yet.
+
+Lorem ipsum dolor sit amet
